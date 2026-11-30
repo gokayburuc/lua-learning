@@ -1,48 +1,38 @@
--- multiple return values
-
+-- Return Multiple Values
 local function getPlayerPosition()
-	return 100, 200
+	return 100, 200 -- Returns X coordinate and Y coordinate.
 end
 
 local x, y = getPlayerPosition()
-print("Player Position: ", "x=" .. x, "y=" .. y)
+print("Current Player Position:", "x=", x, ", y=", y)
 
+-------------------------------------------------------------
+-- Data Type Conversions & Arithmetic Quirks
+-------------------------------------------------------------
 local function getEnemyPowers()
-	return 1, 2, 3, 4, 5
+	return 1, 2, 3, 4, 5 -- Demonstrating multiple returns again.
 end
 
 local a, b, c, d, e = getEnemyPowers()
-print("Enemy powers:", "a=" .. a, "b=" .. b, "c=" .. c, "d=" .. d, "e=" .. e)
+print("\n[Power Stats]:", "a=" .. a, ", b=" .. b, "c=" .. c, "d=" .. d, "e=" .. e)
 
--- Anonymous Functions
-local boost = function(x)
-	return x * 1.5
-end
+-------------------------------------------------------------
+-- Table Iteration Methods (Crucial for understanding Lua data structures)
+-------------------------------------------------------------
 
-print("Boosted Damage:", boost(20))
-print("Boosted Damage:", boost("20"))
-
--- WARN: Lua is dynamic language
-print("10" * 5)
--- print("10"*"foobar") -- WARN: this will give error :  attempt to perform arithmetic on a string value
-
-print("Converted number", tonumber("500")) -- convert the value
-
--- Table Iteration
 local inventory = {
-	slot1 = "Sword",
+	slot1 = "Sword", -- Key is a string.
 	slot2 = "Potion",
 	slot3 = "Map",
 }
 
--- WARN: lua tables are unordered by default
--- lua tables are hash tables
+-- Iterates over ALL key/value pairs, regardless of whether the key is numeric or symbolic.
 for key, item in pairs(inventory) do
-	print(key .. " contains:" .. item)
+	print("Key:", key, "contains:", item)
 end
 
--- ordered list using concat and range
+-- This attempts to access items by explicit numerical index (1, 2, 3...).
 for i = 1, 3 do
-	local key = "slot" .. i
-	print(key .. "contains: " .. inventory[key])
+	local key_str = "slot" .. i -- Reconstructing the expected key name for print output.
+	print(key_str .. " contains: " .. inventory["slot" .. i])
 end

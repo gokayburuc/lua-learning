@@ -17,7 +17,6 @@ end
 
 
 -- Key - Value Pair Tables 
-
 local enemy = {
     type = "Goblin",
     health = 50,

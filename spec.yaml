@@ -1,0 +1,51 @@
+name: "lua-temelleri"
+number: 1
+branch: "feat/001-lua-temelleri"
+oneLiner: "Lua temel sözdizimi ve veri yapılarını öğrenme modülü"
+summary: >
+  Bu spesifikasyon, Lua öğrenim sürecinin ilk aşamasını kapsar.
+  Değişkenler, temel veri tipleri (nil, boolean, number, string),
+  operatörler, koşullu ifadeler, döngüler ve fonksiyon tanımlama
+  konularında çalıştırılabilir örnekler ve alıştırmalar içerir.
+phase: "Requirements"
+sizeEstimate: "S"
+technologies:
+  - "Lua 5.4"
+  - "LuaJIT (opsiyonel)"
+openQuestions:
+  - "Kullanıcı Lua'yı hangi platformda çalıştırıyor? (yerel, gömülü, oyun motoru)"
+  - "Metatable konusuna bu aşamada değinilmeli mi, yoksa ileri seviyeye mi bırakılmalı?"
+
+content: |
+  ## Problem Statement
+  Lua öğrenmeye yeni başlayan bir kullanıcı, dilin temel yapı taşlarını
+  sistematik bir şekilde öğrenmek istiyor. Mevcut kaynaklar ya çok teorik
+  ya da çok dağınık. Bu spec, temel konuları sıralı ve uygulamalı bir
+  şekilde sunmayı amaçlar.
+
+  ## Scope
+  ### Dahil
+  - Değişken tanımlama ve `local` kullanımı
+  - Temel veri tipleri: `nil`, `boolean`, `number`, `string`
+  - Aritmetik, ilişkisel ve mantıksal operatörler
+  - `if / elseif / else` yapıları
+  - `while`, `repeat-until`, `for` döngüleri
+  - Fonksiyon tanımlama, parametreler, dönüş değerleri
+  - Çoklu dönüş değerleri ve değişken argümanlar (`...`)
+
+  ### Hariç
+  - Metatable ve metamethods (ileri seviye spec'e bırakıldı)
+  - Coroutine'ler
+  - Modül sistemi (`require`)
+  - C API entegrasyonu
+
+  ## Requirements
+  - REQ-001: Her konu için çalıştırılabilir en az bir kod örneği sağlanmalı.
+  - REQ-002: Örnekler `lua` yorumlayıcısıyla hatasız çalışmalı.
+  - REQ-003: Alıştırma soruları, öğrenilen kavramı pekiştirmeli.
+  - REQ-004: `local` kullanımı ve global değişkenlerin riskleri vurgulanmalı.
+
+  ## Acceptance Criteria
+  - Kullanıcı, verilen örnekleri kendi ortamında çalıştırabilmeli.
+  - Kullanıcı, basit bir Lua fonksiyonunu sıfırdan yazabilmeli.
+  - Kullanıcı, `nil` ve `false` dışındaki değerlerin truthy olduğunu açıklayabilmeli.
