@@ -53,10 +53,3 @@ print(c1()) --> 2 [10]
 
 
 -- Function Redefinition and Sandboxing
-do
-  local oldSin = math.sin
-  local k = math.pi / 180
-  math.sin = function (x)
-    return oldSin(x * k) -- Redefine math.sin to accept degrees instead of radians [13]
-  end
-end

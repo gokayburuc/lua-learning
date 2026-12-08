@@ -33,7 +33,7 @@ local get_age = function()
 	print("Your age is 39")
 end
 
-function personal_info(firstname, age)
+local function personal_info(firstname, age)
 	print("Hello", firstname)
 	age()
 end

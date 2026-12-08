@@ -19,6 +19,7 @@ print("Player Health after damage:", health)
 local SayHello = greet
 SayHello("Gokay")
 
+-- Args
 function Print_stuff(...)
 	local args = { ... }
 	print("Hello", ...)

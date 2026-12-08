@@ -1,9 +1,3 @@
---[[ 
-    TOPIC FILE: IF/ELSE STRUCTURES (topics/if_else_then.lua)
-
-    Purpose: Demonstrates control flow using conditional statements in Lua.
-    This is how programs make decisions based on variable values.
-]]--
 
 local score = 1100 -- Example score for the first check
 
