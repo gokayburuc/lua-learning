@@ -1,12 +1,13 @@
-
--- local declaration 
+-- local declaration
 local namelist = {
-"Ahmet", "Mehmet", "Cemil"
+	"Ahmet",
+	"Mehmet",
+	"Cemil",
 }
-
 
 print(namelist)
 
 -- This is Global
 Another = "Cemil"
 print(Another)
+

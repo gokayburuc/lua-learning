@@ -1,6 +1,6 @@
 # 📖 Lua Fundamentals Learning Checklist
 
-*This file serves as the primary, actionable checklist for learning Lua.*
+_This file serves as the primary, actionable checklist for learning Lua._
 
 **Purpose:** To track progress and focus study efforts on core language concepts.
 

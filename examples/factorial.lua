@@ -19,4 +19,8 @@ local function Factorial(n)
 	end
 end
 
+local function test_function()
+	local a = io.read("*numbber")
+end
+
 print(Factorial(a))

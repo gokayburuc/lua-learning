@@ -16,6 +16,7 @@ end
 local health = TakeDamage(100, 20)
 print("Player Health after damage:", health)
 
+-- Shadowing
 local SayHello = greet
 SayHello("Gokay")
 
